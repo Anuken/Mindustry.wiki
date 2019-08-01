@@ -1,2 +1,2 @@
-Download: [Sound Test](Mindustry-soundtest.zip)
+Download: [Sound Test JAR](Mindustry-sound-2.jar)
 
