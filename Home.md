@@ -1,2 +1,2 @@
-Download: [Sound Test](sstest.jar)
+Download: [Sound Test](sstest.zip)
 
